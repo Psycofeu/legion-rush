@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Legion Rush – Politique de confidentialité / Privacy policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 18px 60px; line-height: 1.55; color: #1b2550; background: #f6f8fc; }
+  h1 { font-size: 24px; } h2 { font-size: 18px; margin-top: 28px; }
+  .lang { display: flex; gap: 8px; margin-bottom: 16px; }
+  .lang a { padding: 6px 12px; border-radius: 999px; background: #e3e9f7; color: inherit; text-decoration: none; font-weight: 700; }
+  .todo { background: #fff3c4; padding: 2px 6px; border-radius: 6px; }
+  section[hidden] { display: none; }
+</style>
+</head>
+<body>
+<div class="lang"><a href="#fr">Français</a><a href="#en">English</a></div>
+
+<section id="fr">
+<h1>Politique de confidentialité – Legion Rush</h1>
+<p>Dernière mise à jour : 2 décembre 2026. Éditeur : Color Studio, contact : <a href="mailto:vifvanilla@gmail.com">vifvanilla@gmail.com</a>.</p>
+
+<h2>Ce que le jeu enregistre sur ton appareil</h2>
+<p>Ta progression (niveau, pièces, améliorations, skins, réglages) est enregistrée uniquement sur ton téléphone.</p>
+
+<h2>Statistiques anonymes (avec ton accord)</h2>
+<p>Si tu l’acceptes, le jeu envoie des statistiques de jeu anonymes : durée des sessions, parties jouées, niveaux atteints, pubs vues, achats, type d’appareil (Android/iPhone/ordinateur). Ces données sont liées à un identifiant aléatoire créé par le jeu, sans nom, email ni identifiant de l’appareil. Elles servent uniquement à améliorer le jeu. Tu peux désactiver cet envoi à tout moment dans ⚙️ Réglages.</p>
+
+<h2>Classement</h2>
+<p>Si tu joues à la course infinie, ton pseudo et ton meilleur score sont envoyés au serveur du jeu et affichés dans le classement public. N’utilise pas ton vrai nom comme pseudo.</p>
+
+<h2>Sauvegarde cloud</h2>
+<p>Si tu utilises « Sauvegarder », une copie de ta progression est stockée sur le serveur du jeu, associée à un code que toi seul connais.</p>
+
+<h2>Publicités (Google AdMob)</h2>
+<p>Le jeu affiche des publicités fournies par Google AdMob. Google peut collecter des données (dont l’identifiant publicitaire de l’appareil) pour afficher et mesurer les publicités, éventuellement personnalisées si tu y consens. Ton choix est demandé au premier lancement (Union européenne) et modifiable dans ⚙️ Réglages → Confidentialité et pubs. En savoir plus : <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+
+<h2>Notifications</h2>
+<p>Avec ton autorisation, le jeu programme des rappels sur ton téléphone. Aucune donnée n’est envoyée pour cela.</p>
+
+<h2>Conservation et suppression</h2>
+<p>Les statistiques sont conservées au maximum 24 mois. Pour demander la suppression de tes données (score, sauvegarde cloud, statistiques), écris à <a href="mailto:vifvanilla@gmail.com">vifvanilla@gmail.com</a> en indiquant ton pseudo ou ton code de sauvegarde.</p>
+
+<h2>Enfants</h2>
+<p>Le jeu ne collecte pas sciemment de données personnelles d’enfants de moins de 13 ans.</p>
+</section>
+
+<section id="en">
+<h1>Privacy policy – Legion Rush</h1>
+<p>Last updated: December 2, 2026. Publisher: Color Studio, contact: <a href="mailto:vifvanilla@gmail.com">vifvanilla@gmail.com</a>.</p>
+
+<h2>Data stored on your device</h2>
+<p>Your progress (level, coins, upgrades, skins, settings) is stored only on your phone.</p>
+
+<h2>Anonymous statistics (with your consent)</h2>
+<p>If you agree, the game sends anonymous gameplay statistics: session length, games played, levels reached, ads watched, purchases, device type (Android/iPhone/computer). They are linked to a random identifier created by the game, with no name, email or device identifier, and are only used to improve the game. You can turn this off at any time in ⚙️ Settings.</p>
+
+<h2>Leaderboard</h2>
+<p>If you play the endless mode, your nickname and best score are sent to the game server and shown in the public leaderboard. Do not use your real name as a nickname.</p>
+
+<h2>Cloud save</h2>
+<p>If you use “Back up”, a copy of your progress is stored on the game server, linked to a code only you know.</p>
+
+<h2>Ads (Google AdMob)</h2>
+<p>The game shows ads provided by Google AdMob. Google may collect data (including the device advertising ID) to serve and measure ads, personalised if you consent. You are asked at first launch (European Union) and can change your choice in ⚙️ Settings → Privacy &amp; ads. Learn more: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+
+<h2>Notifications</h2>
+<p>With your permission, the game schedules reminders on your phone. No data is sent for this.</p>
+
+<h2>Retention and deletion</h2>
+<p>Statistics are kept for at most 24 months. To have your data deleted (score, cloud save, statistics), write to <a href="mailto:vifvanilla@gmail.com">vifvanilla@gmail.com</a> with your nickname or backup code.</p>
+
+<h2>Children</h2>
+<p>The game does not knowingly collect personal data from children under 13.</p>
+</section>
+
+<script>
+  // show one language: the hash, else the browser language
+  const pick = () => {
+    const l = location.hash === '#en' || (!location.hash && !navigator.language.startsWith('fr')) ? 'en' : 'fr';
+    document.getElementById('fr').hidden = l !== 'fr';
+    document.getElementById('en').hidden = l !== 'en';
+    document.documentElement.lang = l;
+  };
+  addEventListener('hashchange', pick);
+  pick();
+</script>
+</body>
+</html>
